@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>New Task • TaskMaster</title>
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="topbar" role="banner">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">
+              <path d="M6 6H42L36 24L42 42H6L12 24L6 6Z"></path>
+            </svg>
+          </div>
+          <h1 class="brand-title">TaskMaster</h1>
+        </div>
+
+        <div class="topbar-right">
+          <button class="icon-btn" aria-label="Notifications">
+            <span class="material-symbols-outlined">notifications</span>
+          </button>
+          <div class="avatar" title="Profile"></div>
+        </div>
+      </div>
+
+      <main class="main-narrow">
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Create a New Task</h2>
+          </div>
+
+          <form class="form" action="./task.html" method="get">
+            <div class="field">
+              <label for="nt-title" class="label">Task Title</label>
+              <input
+                id="nt-title"
+                type="text"
+                class="input"
+                placeholder="e.g., Design the new dashboard"
+              />
+            </div>
+
+            <div class="field">
+              <label for="nt-desc" class="label"
+                >Description <span class="muted">(optional)</span></label
+              >
+              <textarea
+                id="nt-desc"
+                rows="4"
+                class="textarea"
+                placeholder="Add more details about the task..."
+              ></textarea>
+            </div>
+
+            <div class="grid-2">
+              <div class="field">
+                <label for="nt-date" class="label">Due Date</label>
+                <input id="nt-date" type="date" class="input" />
+              </div>
+              <div class="field">
+                <label for="nt-priority" class="label">Priority</label>
+                <select id="nt-priority" class="select">
+                  <option>Low</option>
+                  <option selected>Medium</option>
+                  <option>High</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="nt-tags" class="label">Tags</label>
+              <input
+                id="nt-tags"
+                type="text"
+                class="input"
+                placeholder="e.g., UI, Design System"
+              />
+            </div>
+
+            <div class="actions end">
+              <a href="./tasks.html" class="btn btn-ghost">Cancel</a>
+              <button type="submit" class="btn btn-primary">Save Task</button>
+            </div>
+          </form>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

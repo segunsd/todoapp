@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Task List • TaskMaster</title>
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="topbar" role="banner">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">
+              <path d="M6 6H42L36 24L42 42H6L12 24L6 6Z"></path>
+            </svg>
+          </div>
+          <h1 class="brand-title">TaskMaster</h1>
+        </div>
+
+        <div class="topbar-right">
+          <button class="icon-btn" aria-label="Menu">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+          <div class="avatar" title="Profile"></div>
+        </div>
+      </div>
+
+      <main class="main">
+        <div class="page-head">
+          <h2>My Tasks</h2>
+          <a href="./new-task.html" class="btn btn-primary">
+            <span class="material-symbols-outlined">add</span>
+            <span>New Task</span>
+          </a>
+        </div>
+
+        <nav class="tabs" aria-label="Task filters">
+          <a href="#" class="tab is-current">All</a>
+          <a href="#" class="tab">Incomplete</a>
+          <a href="#" class="tab">Completed</a>
+        </nav>
+
+        <section class="list">
+          <!-- Card -->
+          <article class="card">
+            <a
+              class="stretched-link"
+              href="./task.html"
+              aria-label="Open task Grocery Shopping"
+            ></a>
+            <div class="card-main">
+              <p class="card-title">Grocery Shopping</p>
+              <p class="card-sub">Due: 2024-03-15</p>
+            </div>
+            <input class="checkbox" type="checkbox" />
+          </article>
+
+          <article class="card">
+            <a
+              class="stretched-link"
+              href="./task.html"
+              aria-label="Open task Book Appointment"
+            ></a>
+            <div class="card-main">
+              <p class="card-title">Book Appointment</p>
+              <p class="card-sub">Due: 2024-03-18</p>
+            </div>
+            <input class="checkbox" type="checkbox" />
+          </article>
+
+          <article class="card">
+            <a
+              class="stretched-link"
+              href="./task.html"
+              aria-label="Open task Pay Bills"
+            ></a>
+            <div class="card-main">
+              <p class="card-title">Pay Bills</p>
+              <p class="card-sub">Due: 2024-03-20</p>
+            </div>
+            <input class="checkbox" type="checkbox" />
+          </article>
+
+          <article class="card">
+            <a
+              class="stretched-link"
+              href="./task.html"
+              aria-label="Open task Schedule Meeting"
+            ></a>
+            <div class="card-main">
+              <p class="card-title">Schedule Meeting</p>
+              <p class="card-sub">Due: 2024-03-22</p>
+            </div>
+            <input class="checkbox" type="checkbox" />
+          </article>
+
+          <article class="card">
+            <a
+              class="stretched-link"
+              href="./task.html"
+              aria-label="Open task Plan Vacation"
+            ></a>
+            <div class="card-main">
+              <p class="card-title">Plan Vacation</p>
+              <p class="card-sub">Due: 2024-03-25</p>
+            </div>
+            <input class="checkbox" type="checkbox" />
+          </article>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
